@@ -1,0 +1,29 @@
+## .NET build output
+[Bb]in/
+[Oo]bj/
+out/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+## macOS
+.DS_Store
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+## NuGet
+*.nupkg
+**/packages/*
+
+## Environment / secrets — appsettings.Development.json in this repo
+## carries a real DB connection string, so keep local overrides out of git
+appsettings.*.json
+!appsettings.json
+!appsettings.Production.json.example
+.env

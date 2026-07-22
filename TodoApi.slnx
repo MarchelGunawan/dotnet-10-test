@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/02.Domain/02.Domain.csproj" />
+    <Project Path="src/03.Shared/03.Shared.csproj" />
+    <Project Path="src/04.Application/04.Application.csproj" />
+    <Project Path="src/05.Infrastructure/05.Infrastructure.csproj" />
+    <Project Path="src/06.WebApi/06.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="src/06.WebApi/TodoApi.Application.Tests/TodoApi.Application.Tests.csproj" />
+  </Folder>
+</Solution>

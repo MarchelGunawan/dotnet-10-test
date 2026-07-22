@@ -1,0 +1,20 @@
+﻿dotnet ef migrations add SqlServerMyAttendanceDbContext_01_InitialCreate --context AppDbContext --project src/05.Infrastructure --startup-project src/06.WebApi --output-dir Models/Migrations/
+
+dotnet ef migrations add SqlServerBCA_03_UpdateModel \
+--context AppDbContext \
+--project src/05.Infrastructure \
+--startup-project src/06.WebApi \
+--output-dir Models/Migrations
+
+dotnet ef database update \
+--project src/05.Infrastructure \
+--startup-project src/06.WebApi
+
+// Untuk melihat semua list migration pada project 
+dotnet ef migrations list --project src/05.Infrastructure --startup-project src/06.WebApi
+
+// roleback migration
+dotnet ef database update [migration_list] --project src/05.Infrastructure --startup-project src/06.WebApi
+
+// menghapus last migration
+dotnet ef migrations remove --project src/05.Infrastructure --startup-project src/06.WebApi
